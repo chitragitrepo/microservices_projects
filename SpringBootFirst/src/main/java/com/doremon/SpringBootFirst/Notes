@@ -1,0 +1,44 @@
+
+
+so,
+if a client want data from the database
+
+then client request the server then server connects to database, database gives the data to the server then server gives to client
+
+so server is important becoz it accepts and return the data
+server --> has multiple layers --> like -> Controller,  Service, Repository
+client -----> servers -----> database (vice versa)
+                 |
+                 |
+                 |
+    Controller, Service, Repository
+
+
+ Controller --> its job is to accept the request and send the data back to the client..  it will not do any processing
+
+ Service -->  It is responsible for doing any kind of processing like finding the logic, doing some opeartion like finding addition of 2 nummbers etc
+  if service want data so its has to connect with database o it has a layer in between called
+  DAO --> Data Access Object (or) Repository
+ Repository --> it is responsible to interact with Database and get the data and give it to service
+
+ So now servcie will do some processing on data and give it back to Client
+pp
+So to create this service or Repository layers  we need to use some Annotation like
+@Service
+
+So in this we create separate packages for each layer and connect this layers with one object
+Normally a service class have some methods which does some processing part
+
+@Service and @Component does the same thing creating the objects
+
+if we need to store the data from Service class inDatabase then we to create a Repository layer
+
+So to add the jdbc code we need a separate class called Repository class
+
+@Repository annotation can be used for repository class
+
+
+We use JDBC template to connect to database
+
+this template is used to connect to database, fire queries, process data and to get the output
+
